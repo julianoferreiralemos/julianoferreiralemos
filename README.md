@@ -1,11 +1,18 @@
-## Olá! Eu meu nome é Juliano Ferreira Noel Lemos 👋
+## Juliano Ferreira
 
-🎓 Estudante de Desenvolvimento de Software Multiplataforma  
-💻 Estudando atualmente: Java, Python, JavaScript, SQL.  
-📚 Conhecimentos: HTML, CSS, Java, Javascript, Python, Node.js, Bootstrap, SQL.    
-🚀 Em constante aprendizado e desenvolvendo projetos práticos
+Backend Developer
 
-🔗 Meu Contato:
-Email: julianolemos1101@gmail.com
-Linkedin: /juliano-ferreira-dev
-Telefone: (16) 99384-4144
+Experience building REST APIs and web applications using Python, Django, Node.js and Java.
+
+### Tech Stack
+- Python, JavaScript, Java
+- Django, Node.js, Express
+- PostgreSQL, MongoDB
+- HTML, CSS, React, Tailwind
+
+### Projects
+Focused on developing backend and web applications with CRUD operations, database integration and modular architecture.
+
+### Contact
+- Email: julianolemos1101@gmail.com
+- LinkedIn: https://www.linkedin.com/in/juliano-ferreira-dev
